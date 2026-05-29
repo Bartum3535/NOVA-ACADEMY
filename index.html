@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NOVA Akademi | Profesyonel Eğitim Platformu</title>
+    <meta
+      name="description"
+      content="İleri seviye profesyoneller için veri, yapay zeka, ürün tasarımı ve siber güvenlik eğitimleri."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="NOVA Akademi ana sayfa">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span class="brand-name">NOVA Akademi</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Ana menü" data-nav>
+        <a href="#kurslar">Kurslar</a>
+        <a href="#yol">Yol Haritası</a>
+        <a href="#takvim">Takvim</a>
+        <a href="#egitmenler">Eğitmenler</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="Kurs ara" data-action="focus-search">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m21 21-4.35-4.35"></path>
+            <circle cx="11" cy="11" r="7"></circle>
+          </svg>
+        </button>
+        <a class="ghost-button" href="#takvim">Demo</a>
+        <a class="solid-button" href="#kurslar">Başvur</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow">Kurumsal öğrenme platformu</p>
+            <h1>NOVA Akademi</h1>
+            <p class="hero-lead">
+              İleri seviye profesyoneller için canlı sınıflar, mentor değerlendirmeleri,
+              uygulamalı projeler ve ölçülebilir gelişim raporları tek merkezde.
+            </p>
+            <div class="hero-actions">
+              <a class="solid-button large" href="#kurslar">Programları İncele</a>
+              <a class="ghost-button large" href="#yol">Öğrenme Yolunu Gör</a>
+            </div>
+            <dl class="trust-strip" aria-label="Platform göstergeleri">
+              <div>
+                <dt>18K+</dt>
+                <dd>mezun</dd>
+              </div>
+              <div>
+                <dt>92</dt>
+                <dd>kurumsal sınıf</dd>
+              </div>
+              <div>
+                <dt>%87</dt>
+                <dd>tamamlama</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-visual">
+            <img src="assets/academy-dashboard.png" alt="NOVA Akademi öğrenme paneli, canlı sınıf ve gelişim grafikleri">
+          </figure>
+        </div>
+
+        <div class="quick-metrics" aria-label="Öne çıkan eğitim metrikleri">
+          <article class="metric-card">
+            <span class="metric-label">Aktif kohort</span>
+            <strong>34</strong>
+            <span>Veri, AI, tasarım ve güvenlik</span>
+          </article>
+          <article class="metric-card">
+            <span class="metric-label">Mentor cevabı</span>
+            <strong>6 saat</strong>
+            <span>Ortalama geri bildirim süresi</span>
+          </article>
+          <article class="metric-card">
+            <span class="metric-label">Portfolyo teslimi</span>
+            <strong>4.920</strong>
+            <span>Değerlendirilmiş proje</span>
+          </article>
+          <article class="metric-card">
+            <span class="metric-label">Sertifika skoru</span>
+            <strong>86/100</strong>
+            <span>Ortalama yetkinlik puanı</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="kurslar" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Program kataloğu</p>
+            <h2 id="catalog-title">İleri seviye eğitimler</h2>
+          </div>
+          <p>
+            Rol bazlı öğrenme yolları; canlı vaka çalışmaları, gerçek veri setleri ve
+            uzman değerlendirmesiyle tamamlanır.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <label class="search-box" for="courseSearch">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m21 21-4.35-4.35"></path>
+              <circle cx="11" cy="11" r="7"></circle>
+            </svg>
+            <input id="courseSearch" type="search" placeholder="Kurs, beceri veya eğitmen ara" autocomplete="off">
+          </label>
+
+          <div class="select-group">
+            <label for="levelFilter">Seviye</label>
+            <select id="levelFilter">
+              <option value="all">Tümü</option>
+              <option value="İleri">İleri</option>
+              <option value="Uzman">Uzman</option>
+              <option value="Kurumsal">Kurumsal</option>
+            </select>
+          </div>
+
+          <div class="select-group">
+            <label for="sortFilter">Sıralama</label>
+            <select id="sortFilter">
+              <option value="popular">Popüler</option>
+              <option value="duration">Süre</option>
+              <option value="score">Puan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="category-tabs" role="tablist" aria-label="Kurs kategorileri">
+          <button class="tab-button is-active" type="button" data-category="all">Tümü</button>
+          <button class="tab-button" type="button" data-category="Veri">Veri</button>
+          <button class="tab-button" type="button" data-category="AI">AI</button>
+          <button class="tab-button" type="button" data-category="Tasarım">Tasarım</button>
+          <button class="tab-button" type="button" data-category="Güvenlik">Güvenlik</button>
+          <button class="tab-button" type="button" data-category="Liderlik">Liderlik</button>
+        </div>
+
+        <div class="catalog-summary">
+          <span id="resultCount">0 program</span>
+          <span>Canlı sınıf, proje ve sertifika dahil</span>
+        </div>
+
+        <div class="course-grid" id="courseGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="path-section" id="yol" aria-labelledby="path-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Öğrenme mimarisi</p>
+            <h2 id="path-title">Profesyonel gelişim yolu</h2>
+          </div>
+          <p>
+            Her program; tanı, yoğun uygulama, portfolyo teslimi ve kurul değerlendirmesiyle
+            ölçülebilir bir kazanıma bağlanır.
+          </p>
+        </div>
+
+        <div class="path-layout">
+          <ol class="timeline">
+            <li>
+              <span>01</span>
+              <div>
+                <h3>Seviye tanıma</h3>
+                <p>Yetkinlik testi, hedef rol analizi ve bireysel çalışma planı.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3>Canlı vaka laboratuvarı</h3>
+                <p>Haftalık oturumlar, ekip çalışmaları ve sektör senaryoları.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3>Portfolyo üretimi</h3>
+                <p>Gerçek brief, veri seti veya güvenlik senaryosu üzerinden teslim.</p>
+              </div>
+            </li>
+            <li>
+              <span>04</span>
+              <div>
+                <h3>Kurul değerlendirmesi</h3>
+                <p>Mentor puanı, teknik rubrik ve doğrulanabilir sertifika.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="outcome-panel">
+            <p class="eyebrow">Haftalık odak</p>
+            <h3>12 haftada ölçülebilir uzmanlık</h3>
+            <div class="outcome-bars" aria-label="Öğrenme dağılımı">
+              <div>
+                <span>Canlı sınıf</span>
+                <strong>%35</strong>
+                <i style="--value: 35%"></i>
+              </div>
+              <div>
+                <span>Uygulama</span>
+                <strong>%40</strong>
+                <i style="--value: 40%"></i>
+              </div>
+              <div>
+                <span>Mentorluk</span>
+                <strong>%15</strong>
+                <i style="--value: 15%"></i>
+              </div>
+              <div>
+                <span>Değerlendirme</span>
+                <strong>%10</strong>
+                <i style="--value: 10%"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule-section" id="takvim" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Canlı takvim</p>
+            <h2 id="schedule-title">Yaklaşan oturumlar</h2>
+          </div>
+          <p>Akşam ve hafta sonu seçenekleriyle çalışan profesyoneller için planlandı.</p>
+        </div>
+
+        <div class="schedule-list">
+          <article class="schedule-item">
+            <time datetime="2026-06-03">03 Haz</time>
+            <div>
+              <h3>Yapay zeka ile iş akışı otomasyonu</h3>
+              <p>19:30 - 21:30 | Online canlı sınıf</p>
+            </div>
+            <a class="ghost-button" href="#kurslar">Kontenjan</a>
+          </article>
+          <article class="schedule-item">
+            <time datetime="2026-06-08">08 Haz</time>
+            <div>
+              <h3>Veri hikayesi ve yönetici sunumu</h3>
+              <p>20:00 - 22:00 | Mentor laboratuvarı</p>
+            </div>
+            <a class="ghost-button" href="#kurslar">Kontenjan</a>
+          </article>
+          <article class="schedule-item">
+            <time datetime="2026-06-15">15 Haz</time>
+            <div>
+              <h3>SOC vaka simülasyonu</h3>
+              <p>19:00 - 22:00 | Uygulamalı güvenlik atölyesi</p>
+            </div>
+            <a class="ghost-button" href="#kurslar">Kontenjan</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="instructor-section" id="egitmenler" aria-labelledby="instructor-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Uzman kadro</p>
+            <h2 id="instructor-title">Mentorlar ve değerlendiriciler</h2>
+          </div>
+          <p>Programlar; sektör deneyimi olan eğitmenler ve bağımsız değerlendirme rubrikleriyle yürütülür.</p>
+        </div>
+
+        <div class="instructor-grid">
+          <article class="instructor-card">
+            <span class="avatar">EK</span>
+            <h3>Elif Kaya</h3>
+            <p>Veri stratejisi ve BI liderliği</p>
+            <strong>148 portfolyo değerlendirmesi</strong>
+          </article>
+          <article class="instructor-card">
+            <span class="avatar">MA</span>
+            <h3>Mert Arslan</h3>
+            <p>Üretken AI sistem tasarımı</p>
+            <strong>32 kurumsal kohort</strong>
+          </article>
+          <article class="instructor-card">
+            <span class="avatar">DS</span>
+            <h3>Deniz Soyer</h3>
+            <p>Ürün araştırması ve servis tasarımı</p>
+            <strong>96 canlı kritik oturumu</strong>
+          </article>
+          <article class="instructor-card">
+            <span class="avatar">BK</span>
+            <h3>Bora Kılıç</h3>
+            <p>Siber savunma ve risk yönetimi</p>
+            <strong>27 SOC simülasyonu</strong>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="course-modal" id="courseModal" aria-hidden="true" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="icon-button modal-close" type="button" aria-label="Detayı kapat" data-close-modal>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+        <img id="modalImage" src="" alt="">
+        <p class="eyebrow" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="modal-stats" id="modalStats"></div>
+        <ul class="modal-modules" id="modalModules"></ul>
+        <a class="solid-button large" href="#takvim" data-close-modal>Görüşme Planla</a>
+      </section>
+    </aside>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top" aria-label="NOVA Akademi ana sayfa">
+        <span class="brand-mark" aria-hidden="true">NA</span>
+        <span class="brand-name">NOVA Akademi</span>
+      </a>
+      <p>İleri seviye eğitim, mentor değerlendirmesi ve doğrulanabilir sertifika altyapısı.</p>
+      <a href="mailto:iletisim@nova-akademi.test">iletisim@nova-akademi.test</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
